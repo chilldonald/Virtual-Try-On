@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Примерка</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="panel">
+    <h1>AI Примерка</h1>
+
+    <div class="file-upload">
+      <input type="file" id="photoInput" accept="image/*" hidden>
+      <button class="primary-button" id="uploadButton">Загрузить фото</button>
+      <p class="hint">Добавь фото, на котором видно человека с хорошим ракурсом.</p>
+    </div>
+
+    <div class="switch-row">
+      <div class="switch">
+        <input type="checkbox" id="toggle1">
+        <label for="toggle1"></label>
+        <span>Сохранить пропорции</span>
+      </div>
+      <div class="switch">
+        <input type="checkbox" id="toggle2">
+        <label for="toggle2"></label>
+        <span>Подбор размера</span>
+      </div>
+    </div>
+
+    <button class="primary-button" id="processButton">Обработать фото</button>
+
+    <div class="preview-card">
+      <div class="preview-title">Результат</div>
+      <div class="photo-preview" id="previewArea">Фото появится здесь после обработки</div>
+      <div class="status" id="statusText">Ждём фотографию.</div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
